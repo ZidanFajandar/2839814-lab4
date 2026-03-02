@@ -1,3 +1,4 @@
+/* 1. Loading Spinner */
 .spinner {
     width: 40px;
     height: 40px;
@@ -12,6 +13,7 @@
     100% { transform: rotate(360deg); }
 }
 
+/* 2. Country Card */
 .country-card {
     background: white;
     padding: 1.5rem;
@@ -20,12 +22,29 @@
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
+/* 3. Border Grid */
 .border-grid {
     display: grid; /* Required: grid or flex */
     grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
     gap: 0.75rem;
 }
 
+/* Border country items */
+.border-grid > div {
+    background: #f4f4f4;
+    padding: 0.5rem;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.border-grid img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0.25rem auto 0;
+}
+
+/* 4. Error Styling */
 .error {
     color: #e74c3c;
     background: #fdecea;
@@ -36,6 +55,7 @@
     font-weight: bold;
 }
 
+/* 5. Hidden State */
 .hidden {
     display: none;
 }
